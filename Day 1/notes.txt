@@ -1,0 +1,81 @@
+public ==entire project
+default=only package(no need to write anyhting)
+protected==in package easily but outside using inheritance
+private==only package
+
+camelcase used in methods (iLoveJavaLanguage)
+pascalcase used on classes(ILoveJavaLanguage)
+
+JDK>JVM>JRE
+
+variables=physical attributes
+methods=actions that we perform
+
+int,char,boolean..= primitive datatypes
+String..= non primitive
+
+protected will be available using inheritance
+
+static belongs to the class itself,it will get stored in the stack memroy and called automatically when instantiated
+static gets loaded when your class is instantiated, this will give errors only in function
+non static methods can be non instantiated
+static method +static variable= can be used
+statuc method+non static varible= errors
+
+deafulr will not get printed in outside the pacakage it is available oly inside the package
+
+use getters and setters to access the private variables
+
+study collection frame for DSA in java
+Protected = “Accessible in subclass, but ONLY through subclass reference”
+
+in java multiple inheritance is not allowed,multilevel is allowed
+
+Multilevel inheritance
+A parent
+|
+|
+B class extends A(single)
+|
+|
+C class extends B(Multi)
+
+
+Ambiguity/Diamond problem :  why java does not support multiple inheritance
+
+Create a class dad and write a method cooking that prints "Dad cooks spicy food"
+Crrate a class Mom and write a method cooking that prints "Mom cooks slowly and tasty"
+Create a kitchen class with main method and call cooking method of dad and Mom
+Create a son class and print cooking method of either father/mother can you print both?
+
+
+diamond problem:
+
+
+                                            cooking
+Mom                                                                                               Dad
+
+                                             Son
+
+To solve diamond problem: interface is used.inteface is part of abstraction
+abstract classes give you partial classes
+either add n=bofy to a function or change it to abstract(no bodyof their own)
+
+interfaces will give 100% abstraction, abstractclasses are partial abstract
+non abstract: no body
+abstract methods: have a body of their own
+all interfaces are abstract by default
+class can be abstract but it can may or may not have abstract methods.
+abstract methods can only be used in abstract classes
+
+either put implementation or make it an abstract class
+extend the class and implement the interface
+ek ek pillar ke under kya hai study that also
+
+all methods in interface are public,final and abstract
+
+Write a java program to give the below
+
+512 256 128 64 32 16 8 4 2 
+swap two variables wihtout using 3rd variable
+swap two varuable 
